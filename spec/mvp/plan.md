@@ -76,10 +76,10 @@ Build bottom-up: a typed API client and its test fixtures first (nothing else ca
 
 | Story | Title | File | Status |
 |-------|-------|------|--------|
-| 7 | Device Registration (One per ConfigEntry) | [story-007-device-registration.md](story-007-device-registration.md) | ⏳ |
-| 8 | Observation Status Sensor | [story-008-status-sensor.md](story-008-status-sensor.md) | ⏳ |
-| 9 | Observation Delay Sensor | [story-009-delay-sensor.md](story-009-delay-sensor.md) | ⏳ |
-| 10 | Observation Cancelled Binary Sensor | [story-010-cancelled-binary-sensor.md](story-010-cancelled-binary-sensor.md) | ⏳ |
+| 7 | Device Registration (One per ConfigEntry) | [story-007-device-registration.md](story-007-device-registration.md) | ✅ |
+| 8 | Observation Status Sensor | [story-008-status-sensor.md](story-008-status-sensor.md) | ✅ |
+| 9 | Observation Delay Sensor | [story-009-delay-sensor.md](story-009-delay-sensor.md) | ✅ |
+| 10 | Observation Cancelled Binary Sensor | [story-010-cancelled-binary-sensor.md](story-010-cancelled-binary-sensor.md) | ✅ |
 
 **Sprint goal**: Every Observation in the authenticated account is live in HA as three entities, grouped under one Device per ConfigEntry per ADR 0001.
 

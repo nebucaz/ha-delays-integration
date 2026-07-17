@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project status
 
-MVP implementation is underway per `spec/mvp/plan.md`. Sprint 1 (Stories 1-3: scaffold, API client, test fixture harness) and Sprint 2 (Stories 4-6: config flow, coordinator, reauth) are complete — `custom_components/delay_meter/` has a manifest, `__init__.py`, `const.py`, `api.py`, `exceptions.py`, `models.py`, `config_flow.py`, `coordinator.py`, `strings.json`, and `translations/en.json`; `tests/` has a full pytest suite with recorded-fixture mocking. Run tests with `pytest` after `pip install -r requirements_test.txt` (see `README.md`).
+MVP implementation is underway per `spec/mvp/plan.md`. Sprint 1 (Stories 1-3: scaffold, API client, test fixture harness), Sprint 2 (Stories 4-6: config flow, coordinator, reauth), and Sprint 3 (Stories 7-10: device registration, status/delay sensors, cancelled binary sensor) are complete — `custom_components/delay_meter/` has a manifest, `__init__.py`, `const.py`, `api.py`, `exceptions.py`, `models.py`, `config_flow.py`, `coordinator.py`, `device.py`, `entity.py`, `sensor.py`, `binary_sensor.py`, `strings.json`, and `translations/en.json`; `tests/` has a full pytest suite with recorded-fixture mocking. Run tests with `pytest` after `pip install -r requirements_test.txt` (see `README.md`).
 
 ## Project intent
 
