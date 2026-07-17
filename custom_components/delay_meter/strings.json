@@ -22,5 +22,18 @@
       "already_configured": "[%key:common::config_flow::abort::already_configured_service%]",
       "reauth_successful": "[%key:common::config_flow::abort::reauth_successful%]"
     }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "state": {
+          "on_time": "On time",
+          "minor_delay": "Minor delay",
+          "delayed": "Delayed",
+          "severely_delayed": "Severely delayed",
+          "cancelled": "Cancelled"
+        }
+      }
+    }
   }
 }

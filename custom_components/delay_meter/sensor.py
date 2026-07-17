@@ -24,6 +24,7 @@ class DelayMeterStatusSensor(DelayMeterObservationEntity, SensorEntity):
 
     _attr_device_class = SensorDeviceClass.ENUM
     _attr_options = STATUS_OPTIONS
+    _attr_translation_key = "status"
 
     def __init__(
         self, coordinator, entry: DelayMeterConfigEntry, observation_id: str, name: str

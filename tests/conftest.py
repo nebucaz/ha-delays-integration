@@ -65,7 +65,10 @@ def mock_observations() -> Any:
 
     Usage: `mock_observations("rate_limited", retry_after="3")`.
     """
-    with aioresponses() as mocked:
+    # Passthrough for the loopback address lets `hass_client`-driven requests (e.g.
+    # diagnostics tests hitting HA's own local test server) reach it for real,
+    # while the delay-meter API origin below stays fully mocked.
+    with aioresponses(passthrough=["http://127.0.0.1"]) as mocked:
 
         def _register(scenario: str, *, retry_after: str | None = None) -> None:
             spec = SCENARIOS[scenario]

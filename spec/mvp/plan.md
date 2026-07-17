@@ -87,8 +87,8 @@ Build bottom-up: a typed API client and its test fixtures first (nothing else ca
 
 | Story | Title | File | Status |
 |-------|-------|------|--------|
-| 11 | Diagnostics with API-Key Redaction | [story-011-diagnostics.md](story-011-diagnostics.md) | ⏳ |
-| 12 | Localization Scaffold (English) | [story-012-localization.md](story-012-localization.md) | ⏳ |
+| 11 | Diagnostics with API-Key Redaction | [story-011-diagnostics.md](story-011-diagnostics.md) | ✅ |
+| 12 | Localization Scaffold (English) | [story-012-localization.md](story-012-localization.md) | ✅ |
 
 **Sprint goal**: Ship-ready polish — safe diagnostics for bug reports, and the HA-native translation scaffold in place for future non-English contributions.
 

@@ -16,3 +16,7 @@ pytest
 ```
 
 Tests run against recorded fixtures in `tests/fixtures/` via `aioresponses` — no live delay-meter instance is required.
+
+## Localization
+
+`custom_components/delay_meter/strings.json` and `translations/en.json` ship English-only for v1, authored independently of delay-meter's own web-app translations. Additional languages are welcome through Home Assistant's normal community-translation process (Lokalise), not as a v1 deliverable.
