@@ -10,6 +10,11 @@ from aioresponses import aioresponses
 
 FIXTURES_DIR = Path(__file__).parent / "fixtures"
 
+
+@pytest.fixture(autouse=True)
+def auto_enable_custom_integrations(enable_custom_integrations: None) -> None:
+    """Make `custom_components/delay_meter` discoverable by HA's loader in every test."""
+
 TEST_BASE_URL = "http://delay-meter.example.com"
 OBSERVATIONS_URL = f"{TEST_BASE_URL}/api/v1/observations"
 

@@ -2,7 +2,7 @@
   "domain": "delay_meter",
   "name": "Delay-Meter",
   "codeowners": ["@nebucaz"],
-  "config_flow": false,
+  "config_flow": true,
   "documentation": "https://github.com/nebucaz/ha-delays-integration",
   "issue_tracker": "https://github.com/nebucaz/ha-delays-integration/issues",
   "iot_class": "cloud_polling",

@@ -66,9 +66,9 @@ Build bottom-up: a typed API client and its test fixtures first (nothing else ca
 
 | Story | Title | File | Status |
 |-------|-------|------|--------|
-| 4 | Config Flow (URL + API Key, Live Validation) | [story-004-config-flow.md](story-004-config-flow.md) | ⏳ |
-| 5 | DataUpdateCoordinator (Polling, 429/401 Handling) | [story-005-coordinator.md](story-005-coordinator.md) | ⏳ |
-| 6 | Reauth Flow on 401 | [story-006-reauth-flow.md](story-006-reauth-flow.md) | ⏳ |
+| 4 | Config Flow (URL + API Key, Live Validation) | [story-004-config-flow.md](story-004-config-flow.md) | ✅ |
+| 5 | DataUpdateCoordinator (Polling, 429/401 Handling) | [story-005-coordinator.md](story-005-coordinator.md) | ✅ |
+| 6 | Reauth Flow on 401 | [story-006-reauth-flow.md](story-006-reauth-flow.md) | ✅ |
 
 **Sprint goal**: A user can add the integration (URL + API key), the coordinator polls on a fixed interval, and both rate-limit and auth-failure cases are handled per delay-meter's documented contract.
 
