@@ -1,0 +1,44 @@
+{
+  "observations": [
+    {
+      "id": "3fa2b1c4-1111-4a2b-9c3d-abcdef123456",
+      "name": "S8 to Bern",
+      "type": "line",
+      "status": "on_time",
+      "delay_minutes": 0,
+      "has_cancellation": false,
+      "aimed_departure_time": "",
+      "created_at": "2026-07-15T10:00:00Z",
+      "line_ref": "ch:1:Line:88:S8",
+      "origin_stop_ref": "ch:1:sloid:8058",
+      "stop_point_ref": "ch:1:sloid:8050",
+      "direction_name": "Bern"
+    }
+  ],
+  "trips": [
+    {
+      "id": "7c21d9aa-2222-4a2b-9c3d-abcdef654321",
+      "label": "Basel → Milano",
+      "journey_options": [
+        {
+          "label": "direct",
+          "legs": [
+            {
+              "published_line_name": "EC5",
+              "origin_name": "Basel SBB",
+              "dest_name": "Milano Centrale",
+              "status": "on_time",
+              "delay_minutes": 0,
+              "has_cancellation": false
+            },
+            {
+              "published_line_name": "IC1",
+              "origin_name": "Basel SBB",
+              "dest_name": "Zürich HB"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

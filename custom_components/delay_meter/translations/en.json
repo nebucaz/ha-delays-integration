@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "url": "Base URL",
+          "api_key": "API key"
+        }
+      },
+      "reauth_confirm": {
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "Service is already configured",
+      "reauth_successful": "Re-authentication was successful"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "state": {
+          "on_time": "On time",
+          "minor_delay": "Minor delay",
+          "delayed": "Delayed",
+          "severely_delayed": "Severely delayed",
+          "cancelled": "Cancelled"
+        }
+      }
+    }
+  }
+}
