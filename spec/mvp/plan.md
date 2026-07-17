@@ -56,9 +56,9 @@ Build bottom-up: a typed API client and its test fixtures first (nothing else ca
 
 | Story | Title | File | Status |
 |-------|-------|------|--------|
-| 1 | Integration Scaffold & Dev Tooling | [story-001-integration-scaffold.md](story-001-integration-scaffold.md) | ⏳ |
-| 2 | Public API Client & Exception Taxonomy | [story-002-public-api-client.md](story-002-public-api-client.md) | ⏳ |
-| 3 | Recorded Test Fixture Harness | [story-003-test-fixture-harness.md](story-003-test-fixture-harness.md) | ⏳ |
+| 1 | Integration Scaffold & Dev Tooling | [story-001-integration-scaffold.md](story-001-integration-scaffold.md) | ✅ |
+| 2 | Public API Client & Exception Taxonomy | [story-002-public-api-client.md](story-002-public-api-client.md) | ✅ |
+| 3 | Recorded Test Fixture Harness | [story-003-test-fixture-harness.md](story-003-test-fixture-harness.md) | ✅ |
 
 **Sprint goal**: Establish the project skeleton, a typed API client covering delay-meter's full response/error contract, and deterministic recorded fixtures — so every later story can be built and tested with no live delay-meter instance.
 

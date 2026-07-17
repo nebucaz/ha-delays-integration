@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project status
 
-This repository is a pre-scaffold. It currently contains only `LICENSE`, `README.md`, and a Python `.gitignore` — no source code, integration manifest, or tests exist yet.
+MVP implementation is underway per `spec/mvp/plan.md`. Sprint 1 (Stories 1-3: scaffold, API client, test fixture harness) is complete — `custom_components/delay_meter/` has a manifest, `__init__.py`, `const.py`, `api.py`, `exceptions.py`, and `models.py`; `tests/` has a full pytest suite with recorded-fixture mocking. Run tests with `pytest` after `pip install -r requirements_test.txt` (see `README.md`).
 
 ## Project intent
 
@@ -33,4 +33,4 @@ Canonical triage roles map 1:1 to identical label strings (`needs-triage`, `need
 
 ### Domain docs
 
-Single-context repo: one `CONTEXT.md` + `docs/adr/` at the repo root (not yet created — produced lazily by `/grill-with-docs`). See `docs/agents/domain.md`.
+Single-context repo: one `CONTEXT.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
